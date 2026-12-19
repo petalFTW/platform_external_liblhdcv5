@@ -1,6 +1,6 @@
 # liblhdcv5
 
-Open-source **LHDC V5** A2DP audio encoder used by Project Infinity-X.
+Open-source **LHDC V5** A2DP audio encoder used by petalOS.
 
 The encoder core is a Rust reimplementation of the Savitech LHDC V5 codec,
 ported from the upstream open-source project
